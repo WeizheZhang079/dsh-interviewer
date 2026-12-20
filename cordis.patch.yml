@@ -1,0 +1,3 @@
+- insert:
+    - id: mianjing
+      name: '@local/mianjing-interview-coach'
